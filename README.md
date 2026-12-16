@@ -7,8 +7,8 @@ it. The HTML report and the traces of failed tests are stored as artifacts.
 
 ```yaml
 functions:
-  node: github.com/circleci-functions/setup-node@v0.5.0
-  playwright: github.com/circleci-functions/setup-playwright@v0.1.0
+  node: github.com/circleci-functions/setup-node@v0.7.0
+  playwright: github.com/circleci-functions/setup-playwright@v0.2.0
 
 jobs:
   e2e:
