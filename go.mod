@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/alecthomas/kong v1.17.0
-	github.com/circleci-functions/toolkit v0.5.0
+	github.com/circleci-functions/toolkit v0.7.0
 	github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510
 	go.yaml.in/yaml/v3 v3.0.4
 	gotest.tools/v3 v3.5.2
